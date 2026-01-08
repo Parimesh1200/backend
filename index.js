@@ -1,0 +1,16 @@
+require('dotenv').config()
+const express = require('express')
+const app = express()
+const port = process.env.PORT
+
+app.get('/', (req,res)=>{
+    res.send("This is my website")
+})
+ 
+app.get('/about', (req,res)=>{
+    res.send("This is about")
+})
+ 
+app.listen(port, ()=>{
+    console.log(`Example app listening on ${port}`)
+})
